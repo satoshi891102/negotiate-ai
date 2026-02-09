@@ -1,0 +1,3 @@
+module.exports=[51432,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(34269);a.n(d("[project]/builds/negotiate-ai/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},47456,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(34269);a.n(d("[project]/builds/negotiate-ai/node_modules/next/dist/client/components/builtin/global-error.js"))},48780,a=>{"use strict";a.i(51432);var b=a.i(47456);a.n(b)}];
+
+//# sourceMappingURL=f2212_next_dist_client_components_builtin_global-error_a529b60b.js.map
